@@ -220,7 +220,7 @@ Sonuçlar, ON-OFF kontrolcünün anahtarlamalı yapısı gereği referans etraf�
 
 Bu depoyu veya kodları kullanmanız hâlinde aşağıdaki çalışmaya atıf yapmanız rica olunur:
 
-> IRCI, F. T., NAKAY, M. Y., YILDIRIM, A., ÇELEBİ, M. F., & DOĞRUEL, M. (2026). *Design, Modeling, and Real-Time Performance Analysis of Peltier-Based Thermoelectric Systems and Different Control Strategies for PCR Devices.* Çukurova University, Journal of the Faculty of Engineering, 39(2), 287–300. DOI: 10.33988/auvfd.1221352
+> IRCI, F. T., NAKAY, M. Y., YILDIRIM, A., ÇELEBİ, M. F., & DOĞRUEL, M. (2026). *Design, Modeling, and Real-Time Performance Analysis of Peltier-Based Thermoelectric Systems and Different Control Strategies for PCR Devices.* Çukurova University, Journal of the Faculty of Engineering
 
 ```bibtex
 @article{irci2026pcr,
