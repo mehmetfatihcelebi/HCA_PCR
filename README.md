@@ -229,11 +229,11 @@ Bu depoyu veya kodları kullanmanız hâlinde aşağıdaki çalışmaya atıf ya
   author  = {IRCI, F{\i}rat T{\"u}rker and NAKAY, Muzaffer Ya{\u{g}}{\i}z and
              YILDIRIM, Alper and {\c{C}}ELEB{\.I}, Mehmet Fatih and DO{\u{G}}RUEL, Murat},
   journal = {{\c{C}}ukurova University, Journal of the Faculty of Engineering},
-  volume  = {39},
-  number  = {2},
-  pages   = {287--300},
-  year    = {2026},
-  doi     = {10.33988/auvfd.1221352}
+  volume  = 
+  number  = 
+  pages   = 
+  year    = 
+  doi     = 
 }
 ```
 
