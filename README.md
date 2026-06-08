@@ -241,7 +241,7 @@ Bu depoyu veya kodları kullanmanız hâlinde aşağıdaki çalışmaya atıf ya
 
 ## 9. Lisans
 
-Çalışma kapsamındaki tüm deney verileri ve kodlar, ilerideki araştırmacıların deneyleri tekrarlayabilmesi ve simülasyon ortamlarında kullanabilmesi amacıyla **açık kaynak** olarak paylaşılmaktadır. Depoya bir `LICENSE` dosyası eklenmesi (ör. MIT veya CC BY 4.0) önerilir.
+Çalışma kapsamındaki tüm deney verileri ve kodlar, ilerideki araştırmacıların deneyleri tekrarlayabilmesi ve simülasyon ortamlarında kullanabilmesi amacıyla **açık kaynak** olarak paylaşılmaktadır.
 
 ---
 
